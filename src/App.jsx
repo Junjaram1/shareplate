@@ -4,7 +4,9 @@ import Hero from "./components/Hero/Hero";
 import OurStory from "./components/OurStory/OurStory";
 import AboutUs from "./components/AboutUs/AboutUs";
 import Donation from "./components/Donate/Donate";
-import Events from "./components/EventsList/EventList";
+//import Events from "./components/EventsList/EventList";
+import Events from "./pages/Events";
+import AdminEvents from "./components/AdminEvents/AdminEvents";
 import ContributeFood from "./components/ContributeFood/ContributeFood";
 import { Routes, Route } from "react-router-dom";
 import "./App.css";
@@ -42,6 +44,16 @@ function App() {
             <>
               <Navbar />
               <Events />
+              <Footer />
+            </>
+          }
+        />
+        <Route
+          path="/eventmng"
+          element={
+            <>
+              <Navbar />
+              <AdminEvents />
               <Footer />
             </>
           }
